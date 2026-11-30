@@ -4,34 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "8am-4pm",
-        "date": "2026-11-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2134
-      },
-      {
-        "shipName": "8am-9pm",
-        "date": "2026-11-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2030
-      },
-      {
-        "shipName": "AIDAbella",
-        "date": "2026-11-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2030
-      },
-      {
-        "shipName": "Carnival Miracle",
-        "date": "2026-11-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2134
-      },
-      {
         "shipName": "8am-5pm",
         "date": "2026-12-02",
         "arrivalTime": "--:--",
@@ -284,7 +256,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-11-30T04:25:47.676Z"
+    "scrapedAt": "2026-11-30T15:58:46.455Z"
   },
   {
     "recordType": "port",
@@ -613,7 +585,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-11-30T04:25:47.936Z"
+    "scrapedAt": "2026-11-30T15:58:46.760Z"
   },
   {
     "recordType": "port",
@@ -970,6 +942,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-11-30T04:25:48.181Z"
+    "scrapedAt": "2026-11-30T15:58:46.999Z"
   }
 ]
