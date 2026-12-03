@@ -256,26 +256,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-02T03:59:52.081Z"
+    "scrapedAt": "2026-12-03T03:39:56.634Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "9am-5pm",
-        "date": "2026-12-01",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2700
-      },
-      {
-        "shipName": "Resilient Lady",
-        "date": "2026-12-01",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2700
-      },
       {
         "shipName": "8am-4pm",
         "date": "2026-12-02",
@@ -585,7 +571,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-02T03:59:52.395Z"
+    "scrapedAt": "2026-12-03T03:39:56.956Z"
   },
   {
     "recordType": "port",
@@ -942,6 +928,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-02T03:59:52.738Z"
+    "scrapedAt": "2026-12-03T03:39:57.312Z"
   }
 ]
