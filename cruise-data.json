@@ -4,20 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "8am-4pm",
-        "date": "2026-12-03",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2134
-      },
-      {
-        "shipName": "Carnival Legend",
-        "date": "2026-12-03",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2134
-      },
-      {
         "shipName": "7am-10pm",
         "date": "2026-12-07",
         "arrivalTime": "--:--",
@@ -235,26 +221,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-04T04:59:04.004Z"
+    "scrapedAt": "2026-12-04T13:59:52.718Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "Britannia",
-        "date": "2026-12-03",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3648
-      },
-      {
-        "shipName": "early morning-early evening",
-        "date": "2026-12-03",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3648
-      },
       {
         "shipName": "7am-8pm",
         "date": "2026-12-06",
@@ -536,26 +508,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-04T04:59:04.663Z"
+    "scrapedAt": "2026-12-04T13:59:52.858Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-03",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 5400
-      },
-      {
-        "shipName": "Allure Of The Seas",
-        "date": "2026-12-03",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 5400
-      },
       {
         "shipName": "7am-5pm",
         "date": "2026-12-05",
@@ -690,7 +648,7 @@
         "passengers": 2500
       },
       {
-        "shipName": "8am-5pm",
+        "shipName": "7:30am-5pm",
         "date": "2026-12-16",
         "arrivalTime": "--:--",
         "departureTime": "--:--",
@@ -865,6 +823,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-04T04:59:05.102Z"
+    "scrapedAt": "2026-12-04T13:59:52.999Z"
   }
 ]
