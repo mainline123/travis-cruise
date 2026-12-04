@@ -4,27 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "8am-5pm",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 4070
-      },
-      {
-        "shipName": "Carnival Liberty",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2974
-      },
-      {
-        "shipName": "Norwegian Epic",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 4070
-      },
-      {
         "shipName": "8am-4pm",
         "date": "2026-12-03",
         "arrivalTime": "--:--",
@@ -256,26 +235,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-03T03:39:56.634Z"
+    "scrapedAt": "2026-12-04T04:59:04.004Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-4pm",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3974
-      },
-      {
-        "shipName": "Carnival Horizon",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3974
-      },
       {
         "shipName": "Britannia",
         "date": "2026-12-03",
@@ -571,40 +536,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-03T03:39:56.956Z"
+    "scrapedAt": "2026-12-04T04:59:04.663Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7:30am-4:45pm",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2500
-      },
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
-      },
-      {
-        "shipName": "Disney Treasure",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2500
-      },
-      {
-        "shipName": "Mariner Of The Seas",
-        "date": "2026-12-02",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
-      },
       {
         "shipName": "8am-5pm",
         "date": "2026-12-03",
@@ -928,6 +865,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-03T03:39:57.312Z"
+    "scrapedAt": "2026-12-04T04:59:05.102Z"
   }
 ]
