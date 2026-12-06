@@ -221,7 +221,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-06T02:04:28.031Z"
+    "scrapedAt": "2026-12-06T10:42:26.235Z"
   },
   {
     "recordType": "port",
@@ -508,26 +508,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-06T02:04:28.042Z"
+    "scrapedAt": "2026-12-06T10:42:26.373Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7am-5pm",
-        "date": "2026-12-05",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2368
-      },
-      {
-        "shipName": "Norwegian Jewel",
-        "date": "2026-12-05",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2368
-      },
       {
         "shipName": "7am-5pm",
         "date": "2026-12-07",
@@ -823,6 +809,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-06T02:04:28.398Z"
+    "scrapedAt": "2026-12-06T10:42:26.508Z"
   }
 ]
