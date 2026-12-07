@@ -144,7 +144,7 @@
         "passengers": 2030
       },
       {
-        "shipName": "7am-10pm",
+        "shipName": "7am-9:30pm",
         "date": "2026-12-21",
         "arrivalTime": "--:--",
         "departureTime": "--:--",
@@ -221,26 +221,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-07T01:24:21.893Z"
+    "scrapedAt": "2026-12-07T23:57:10.734Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "7am-8pm",
-        "date": "2026-12-06",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2894
-      },
-      {
-        "shipName": "Mein Schiff 1",
-        "date": "2026-12-06",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2894
-      },
       {
         "shipName": "8am-4pm",
         "date": "2026-12-08",
@@ -508,7 +494,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-07T01:24:21.899Z"
+    "scrapedAt": "2026-12-07T23:57:10.745Z"
   },
   {
     "recordType": "port",
@@ -809,6 +795,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-07T01:24:22.204Z"
+    "scrapedAt": "2026-12-07T23:57:11.069Z"
   }
 ]
