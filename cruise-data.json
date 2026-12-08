@@ -4,20 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "7am-10pm",
-        "date": "2026-12-07",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2894
-      },
-      {
-        "shipName": "Mein Schiff 1",
-        "date": "2026-12-07",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2894
-      },
-      {
         "shipName": "10am-6pm",
         "date": "2026-12-08",
         "arrivalTime": "--:--",
@@ -221,7 +207,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-07T23:57:10.734Z"
+    "scrapedAt": "2026-12-08T10:29:21.670Z"
   },
   {
     "recordType": "port",
@@ -494,40 +480,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-07T23:57:10.745Z"
+    "scrapedAt": "2026-12-08T10:29:21.925Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7am-5pm",
-        "date": "2026-12-07",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1936
-      },
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-07",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2382
-      },
-      {
-        "shipName": "Norwegian Gem",
-        "date": "2026-12-07",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2382
-      },
-      {
-        "shipName": "Norwegian Sun",
-        "date": "2026-12-07",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1936
-      },
       {
         "shipName": "9am-5pm",
         "date": "2026-12-08",
@@ -795,6 +753,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-07T23:57:11.069Z"
+    "scrapedAt": "2026-12-08T10:29:22.187Z"
   }
 ]
