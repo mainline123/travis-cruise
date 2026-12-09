@@ -4,20 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "10am-6pm",
-        "date": "2026-12-08",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 700
-      },
-      {
-        "shipName": "Seven Seas Mariner",
-        "date": "2026-12-08",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 700
-      },
-      {
         "shipName": "9am-5pm",
         "date": "2026-12-09",
         "arrivalTime": "--:--",
@@ -207,26 +193,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-08T22:02:03.355Z"
+    "scrapedAt": "2026-12-09T06:57:25.738Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-4pm",
-        "date": "2026-12-08",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1850
-      },
-      {
-        "shipName": "Eurodam",
-        "date": "2026-12-08",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1850
-      },
       {
         "shipName": "8am-5pm",
         "date": "2026-12-09",
@@ -480,26 +452,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-08T22:02:03.687Z"
+    "scrapedAt": "2026-12-09T06:57:25.910Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "9am-5pm",
-        "date": "2026-12-08",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3140
-      },
-      {
-        "shipName": "Caribbean Princess",
-        "date": "2026-12-08",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3140
-      },
       {
         "shipName": "7am-5pm",
         "date": "2026-12-09",
@@ -753,6 +711,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-08T22:02:03.991Z"
+    "scrapedAt": "2026-12-09T06:57:26.079Z"
   }
 ]
