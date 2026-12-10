@@ -4,20 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "9am-5pm",
-        "date": "2026-12-09",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3690
-      },
-      {
-        "shipName": "Carnival Magic",
-        "date": "2026-12-09",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3690
-      },
-      {
         "shipName": "early morning-evening",
         "date": "2026-12-11",
         "arrivalTime": "--:--",
@@ -193,26 +179,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-09T22:13:51.014Z"
+    "scrapedAt": "2026-12-10T10:38:51.409Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-09",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
-      },
-      {
-        "shipName": "Mariner Of The Seas",
-        "date": "2026-12-09",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
-      },
       {
         "shipName": "10am-6pm",
         "date": "2026-12-10",
@@ -452,26 +424,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-09T22:13:51.205Z"
+    "scrapedAt": "2026-12-10T10:38:51.627Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7am-5pm",
-        "date": "2026-12-09",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 4070
-      },
-      {
-        "shipName": "Norwegian Epic",
-        "date": "2026-12-09",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 4070
-      },
       {
         "shipName": "8am-5pm",
         "date": "2026-12-10",
@@ -711,6 +669,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-09T22:13:51.417Z"
+    "scrapedAt": "2026-12-10T10:38:51.848Z"
   }
 ]
