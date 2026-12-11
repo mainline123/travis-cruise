@@ -179,26 +179,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-11T04:10:08.733Z"
+    "scrapedAt": "2026-12-11T21:14:07.636Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "10am-6pm",
-        "date": "2026-12-10",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2446
-      },
-      {
-        "shipName": "MSC Poesia",
-        "date": "2026-12-10",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2446
-      },
       {
         "shipName": "8am-5pm",
         "date": "2026-12-15",
@@ -424,26 +410,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-11T04:10:08.919Z"
+    "scrapedAt": "2026-12-11T21:14:07.901Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-10",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3858
-      },
-      {
-        "shipName": "Independence Of The Seas",
-        "date": "2026-12-10",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3858
-      },
       {
         "shipName": "9am-6pm",
         "date": "2026-12-12",
@@ -669,6 +641,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-11T04:10:09.091Z"
+    "scrapedAt": "2026-12-11T21:14:08.150Z"
   }
 ]
