@@ -4,20 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "early morning-evening",
-        "date": "2026-12-11",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2080
-      },
-      {
-        "shipName": "Queen Elizabeth",
-        "date": "2026-12-11",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2080
-      },
-      {
         "shipName": "8am-9pm",
         "date": "2026-12-13",
         "arrivalTime": "--:--",
@@ -179,7 +165,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-11T21:14:07.636Z"
+    "scrapedAt": "2026-12-12T11:20:38.502Z"
   },
   {
     "recordType": "port",
@@ -410,7 +396,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-11T21:14:07.901Z"
+    "scrapedAt": "2026-12-12T11:20:38.712Z"
   },
   {
     "recordType": "port",
@@ -641,6 +627,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-11T21:14:08.150Z"
+    "scrapedAt": "2026-12-12T11:20:38.935Z"
   }
 ]
