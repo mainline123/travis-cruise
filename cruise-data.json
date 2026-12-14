@@ -4,20 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "8am-9pm",
-        "date": "2026-12-13",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2030
-      },
-      {
-        "shipName": "AIDAbella",
-        "date": "2026-12-13",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2030
-      },
-      {
         "shipName": "2pm-10pm",
         "date": "2026-12-14",
         "arrivalTime": "--:--",
@@ -165,7 +151,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-13T18:13:40.251Z"
+    "scrapedAt": "2026-12-14T08:08:28.392Z"
   },
   {
     "recordType": "port",
@@ -396,7 +382,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-13T18:13:40.472Z"
+    "scrapedAt": "2026-12-14T08:08:28.636Z"
   },
   {
     "recordType": "port",
@@ -613,6 +599,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-13T18:13:40.692Z"
+    "scrapedAt": "2026-12-14T08:08:28.881Z"
   }
 ]
