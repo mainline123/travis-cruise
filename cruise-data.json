@@ -4,34 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "2pm-10pm",
-        "date": "2026-12-14",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 750
-      },
-      {
-        "shipName": "8am-6pm",
-        "date": "2026-12-14",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 700
-      },
-      {
-        "shipName": "Seven Seas Mariner",
-        "date": "2026-12-14",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 700
-      },
-      {
-        "shipName": "Seven Seas Splendor",
-        "date": "2026-12-14",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 750
-      },
-      {
         "shipName": "8am-4pm",
         "date": "2026-12-16",
         "arrivalTime": "--:--",
@@ -151,7 +123,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-14T08:08:28.392Z"
+    "scrapedAt": "2026-12-15T05:29:42.538Z"
   },
   {
     "recordType": "port",
@@ -382,7 +354,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-14T08:08:28.636Z"
+    "scrapedAt": "2026-12-15T05:29:42.768Z"
   },
   {
     "recordType": "port",
@@ -599,6 +571,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-14T08:08:28.881Z"
+    "scrapedAt": "2026-12-15T05:29:42.968Z"
   }
 ]
