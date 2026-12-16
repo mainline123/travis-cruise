@@ -123,33 +123,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-16T01:28:58.152Z"
+    "scrapedAt": "2026-12-16T12:50:26.076Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-15",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1964
-      },
-      {
-        "shipName": "Seven Seas Splendor",
-        "date": "2026-12-15",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 750
-      },
-      {
-        "shipName": "Zuiderdam",
-        "date": "2026-12-15",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1964
-      },
       {
         "shipName": "8am-4:30pm",
         "date": "2026-12-16",
@@ -354,40 +333,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-16T01:28:58.238Z"
+    "scrapedAt": "2026-12-16T12:50:26.257Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7am-5pm",
-        "date": "2026-12-15",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2368
-      },
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-15",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2668
-      },
-      {
-        "shipName": "Norwegian Jewel",
-        "date": "2026-12-15",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2368
-      },
-      {
-        "shipName": "Rotterdam",
-        "date": "2026-12-15",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2668
-      },
       {
         "shipName": "7:30am-4:45pm",
         "date": "2026-12-16",
@@ -571,6 +522,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-16T01:28:58.326Z"
+    "scrapedAt": "2026-12-16T12:50:26.445Z"
   }
 ]
