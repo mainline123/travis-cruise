@@ -4,34 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "8am-4pm",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3974
-      },
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 746
-      },
-      {
-        "shipName": "Carnival Horizon",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3974
-      },
-      {
-        "shipName": "Seven Seas Grandeur",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 746
-      },
-      {
         "shipName": "8am-9pm",
         "date": "2026-12-20",
         "arrivalTime": "--:--",
@@ -123,40 +95,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-17T02:03:09.600Z"
+    "scrapedAt": "2026-12-17T08:44:00.491Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-4:30pm",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2700
-      },
-      {
-        "shipName": "9am-7pm",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2446
-      },
-      {
-        "shipName": "MSC Poesia",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2446
-      },
-      {
-        "shipName": "Resilient Lady",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2700
-      },
       {
         "shipName": "12pm-7pm",
         "date": "2026-12-17",
@@ -333,40 +277,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-17T02:03:09.841Z"
+    "scrapedAt": "2026-12-17T08:44:00.682Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7:30am-4:45pm",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2500
-      },
-      {
-        "shipName": "7:30am-5pm",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
-      },
-      {
-        "shipName": "Disney Treasure",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2500
-      },
-      {
-        "shipName": "Mariner Of The Seas",
-        "date": "2026-12-16",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
-      },
       {
         "shipName": "8am-5pm",
         "date": "2026-12-17",
@@ -522,6 +438,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-17T02:03:10.098Z"
+    "scrapedAt": "2026-12-17T08:44:01.003Z"
   }
 ]
