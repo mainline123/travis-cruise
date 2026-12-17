@@ -95,7 +95,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-17T08:44:00.491Z"
+    "scrapedAt": "2026-12-17T15:38:15.783Z"
   },
   {
     "recordType": "port",
@@ -277,7 +277,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-17T08:44:00.682Z"
+    "scrapedAt": "2026-12-17T15:38:16.009Z"
   },
   {
     "recordType": "port",
@@ -438,6 +438,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-17T08:44:01.003Z"
+    "scrapedAt": "2026-12-17T15:38:16.166Z"
   }
 ]
