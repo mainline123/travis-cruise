@@ -95,26 +95,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-18T04:04:38.263Z"
+    "scrapedAt": "2026-12-18T10:43:13.074Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "12pm-7pm",
-        "date": "2026-12-17",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 408
-      },
-      {
-        "shipName": "Europa",
-        "date": "2026-12-17",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 408
-      },
       {
         "shipName": "7am-8pm",
         "date": "2026-12-20",
@@ -277,26 +263,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-18T04:04:38.515Z"
+    "scrapedAt": "2026-12-18T10:43:13.162Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-17",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 5400
-      },
-      {
-        "shipName": "Allure Of The Seas",
-        "date": "2026-12-17",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 5400
-      },
       {
         "shipName": "7am-5pm",
         "date": "2026-12-18",
@@ -438,6 +410,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-18T04:04:38.763Z"
+    "scrapedAt": "2026-12-18T10:43:13.197Z"
   }
 ]
