@@ -95,7 +95,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-18T10:43:13.074Z"
+    "scrapedAt": "2026-12-18T16:37:02.415Z"
   },
   {
     "recordType": "port",
@@ -263,153 +263,83 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-18T10:43:13.162Z"
+    "scrapedAt": "2026-12-18T16:37:02.731Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
       {
-        "shipName": "7am-5pm",
-        "date": "2026-12-18",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2382
-      },
-      {
         "shipName": "Norwegian Gem",
         "date": "2026-12-18",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "07:00",
+        "departureTime": "17:00",
         "passengers": 2382
-      },
-      {
-        "shipName": "8am-6pm",
-        "date": "2026-12-23",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 4070
       },
       {
         "shipName": "Norwegian Epic",
         "date": "2026-12-23",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "08:00",
+        "departureTime": "18:00",
         "passengers": 4070
-      },
-      {
-        "shipName": "9:30am-6pm",
-        "date": "2026-12-24",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
       },
       {
         "shipName": "Explorer Of The Seas",
         "date": "2026-12-24",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "09:30",
+        "departureTime": "18:00",
         "passengers": 3114
-      },
-      {
-        "shipName": "7am-3pm",
-        "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3858
       },
       {
         "shipName": "Independence Of The Seas",
         "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "07:00",
+        "departureTime": "15:00",
         "passengers": 3858
-      },
-      {
-        "shipName": "7am-4pm",
-        "date": "2026-12-26",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 5400
       },
       {
         "shipName": "Oasis Of The Seas",
         "date": "2026-12-26",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "07:00",
+        "departureTime": "16:00",
         "passengers": 5400
-      },
-      {
-        "shipName": "7am-4pm",
-        "date": "2026-12-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3634
       },
       {
         "shipName": "Freedom Of The Seas",
         "date": "2026-12-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "07:00",
+        "departureTime": "16:00",
         "passengers": 3634
-      },
-      {
-        "shipName": "7:30am-4:45pm",
-        "date": "2026-12-30",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2500
-      },
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-30",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
       },
       {
         "shipName": "Disney Treasure",
         "date": "2026-12-30",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "07:30",
+        "departureTime": "16:45",
         "passengers": 2500
       },
       {
         "shipName": "Mariner Of The Seas",
         "date": "2026-12-30",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "08:00",
+        "departureTime": "17:00",
         "passengers": 3114
-      },
-      {
-        "shipName": "11am-7pm",
-        "date": "2026-12-31",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 4132
-      },
-      {
-        "shipName": "9am-6pm",
-        "date": "2026-12-31",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3858
       },
       {
         "shipName": "Independence Of The Seas",
         "date": "2026-12-31",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "09:00",
+        "departureTime": "18:00",
         "passengers": 3858
       },
       {
         "shipName": "MSC Seaside",
         "date": "2026-12-31",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "11:00",
+        "departureTime": "19:00",
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-18T10:43:13.197Z"
+    "scrapedAt": "2026-12-18T16:37:02.741Z"
   }
 ]
