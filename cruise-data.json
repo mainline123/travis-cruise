@@ -4,31 +4,45 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "Mein Schiff 1",
-        "date": "2026-12-21",
-        "arrivalTime": "07:00",
-        "departureTime": "21:30",
-        "passengers": 2894
+        "shipName": "8am-5pm",
+        "date": "2026-12-23",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
+        "passengers": 3114
       },
       {
         "shipName": "Mariner Of The Seas",
         "date": "2026-12-23",
-        "arrivalTime": "08:00",
-        "departureTime": "17:00",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
         "passengers": 3114
+      },
+      {
+        "shipName": "8am-5pm",
+        "date": "2026-12-24",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
+        "passengers": 3646
       },
       {
         "shipName": "Carnival Dream",
         "date": "2026-12-24",
-        "arrivalTime": "08:00",
-        "departureTime": "17:00",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
         "passengers": 3646
+      },
+      {
+        "shipName": "8am-6pm",
+        "date": "2026-12-25",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
+        "passengers": 1248
       },
       {
         "shipName": "Oceania Marina",
         "date": "2026-12-25",
-        "arrivalTime": "08:00",
-        "departureTime": "18:00",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
         "passengers": 1248
       },
       {
@@ -39,14 +53,21 @@
         "passengers": 930
       },
       {
+        "shipName": "8am-5pm",
+        "date": "2026-12-31",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
+        "passengers": 1200
+      },
+      {
         "shipName": "Oceania Vista",
         "date": "2026-12-31",
-        "arrivalTime": "08:00",
-        "departureTime": "17:00",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-22T00:56:34.632Z"
+    "scrapedAt": "2026-12-22T15:13:24.839Z"
   },
   {
     "recordType": "port",
@@ -200,7 +221,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-22T00:56:34.944Z"
+    "scrapedAt": "2026-12-22T15:13:24.931Z"
   },
   {
     "recordType": "port",
@@ -333,6 +354,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-22T00:56:35.063Z"
+    "scrapedAt": "2026-12-22T15:13:25.013Z"
   }
 ]
