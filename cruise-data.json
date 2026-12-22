@@ -4,59 +4,31 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "7am-9:30pm",
-        "date": "2026-12-21",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2894
-      },
-      {
         "shipName": "Mein Schiff 1",
         "date": "2026-12-21",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "07:00",
+        "departureTime": "21:30",
         "passengers": 2894
-      },
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-23",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3114
       },
       {
         "shipName": "Mariner Of The Seas",
         "date": "2026-12-23",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "08:00",
+        "departureTime": "17:00",
         "passengers": 3114
-      },
-      {
-        "shipName": "8am-5pm",
-        "date": "2026-12-24",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3646
       },
       {
         "shipName": "Carnival Dream",
         "date": "2026-12-24",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "08:00",
+        "departureTime": "17:00",
         "passengers": 3646
-      },
-      {
-        "shipName": "8am-6pm",
-        "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1248
       },
       {
         "shipName": "Oceania Marina",
         "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "08:00",
+        "departureTime": "18:00",
         "passengers": 1248
       },
       {
@@ -67,21 +39,14 @@
         "passengers": 930
       },
       {
-        "shipName": "8am-5pm",
-        "date": "2026-12-31",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1200
-      },
-      {
         "shipName": "Oceania Vista",
         "date": "2026-12-31",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "08:00",
+        "departureTime": "17:00",
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-21T18:07:09.716Z"
+    "scrapedAt": "2026-12-22T00:56:34.632Z"
   },
   {
     "recordType": "port",
@@ -235,7 +200,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-21T18:07:09.804Z"
+    "scrapedAt": "2026-12-22T00:56:34.944Z"
   },
   {
     "recordType": "port",
@@ -368,6 +333,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-21T18:07:09.911Z"
+    "scrapedAt": "2026-12-22T00:56:35.063Z"
   }
 ]
