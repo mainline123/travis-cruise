@@ -67,26 +67,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-23T01:11:03.607Z"
+    "scrapedAt": "2026-12-23T07:39:03.232Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "9am-6pm",
-        "date": "2026-12-22",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 926
-      },
-      {
-        "shipName": "Explora III",
-        "date": "2026-12-22",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 926
-      },
       {
         "shipName": "8am-4pm",
         "date": "2026-12-23",
@@ -221,7 +207,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-23T01:11:03.725Z"
+    "scrapedAt": "2026-12-23T07:39:03.416Z"
   },
   {
     "recordType": "port",
@@ -354,6 +340,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-23T01:11:03.839Z"
+    "scrapedAt": "2026-12-23T07:39:03.531Z"
   }
 ]
