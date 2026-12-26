@@ -11,14 +11,21 @@
         "passengers": 930
       },
       {
+        "shipName": "8am-5pm",
+        "date": "2026-12-31",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
+        "passengers": 1200
+      },
+      {
         "shipName": "Oceania Vista",
         "date": "2026-12-31",
-        "arrivalTime": "08:00",
-        "departureTime": "17:00",
+        "arrivalTime": "--:--",
+        "departureTime": "--:--",
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-26T14:41:53.147Z"
+    "scrapedAt": "2026-12-26T19:17:01.541Z"
   },
   {
     "recordType": "port",
@@ -88,7 +95,7 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-26T14:41:53.403Z"
+    "scrapedAt": "2026-12-26T19:17:01.706Z"
   },
   {
     "recordType": "port",
@@ -179,6 +186,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-26T14:41:53.504Z"
+    "scrapedAt": "2026-12-26T19:17:01.905Z"
   }
 ]
