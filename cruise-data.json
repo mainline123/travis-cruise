@@ -4,20 +4,6 @@
     "name": "Montego Bay",
     "upcomingArrivals": [
       {
-        "shipName": "8am-6pm",
-        "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1248
-      },
-      {
-        "shipName": "Oceania Marina",
-        "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1248
-      },
-      {
         "shipName": "Viking Mars",
         "date": "2026-12-30",
         "arrivalTime": "--:--",
@@ -25,40 +11,19 @@
         "passengers": 930
       },
       {
-        "shipName": "8am-5pm",
-        "date": "2026-12-31",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1200
-      },
-      {
         "shipName": "Oceania Vista",
         "date": "2026-12-31",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
+        "arrivalTime": "08:00",
+        "departureTime": "17:00",
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-26T01:29:59.260Z"
+    "scrapedAt": "2026-12-26T14:41:53.147Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "9am-6pm",
-        "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2446
-      },
-      {
-        "shipName": "MSC Poesia",
-        "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2446
-      },
       {
         "shipName": "8am-4pm",
         "date": "2026-12-29",
@@ -123,26 +88,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-26T01:29:59.368Z"
+    "scrapedAt": "2026-12-26T14:41:53.403Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7am-3pm",
-        "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3858
-      },
-      {
-        "shipName": "Independence Of The Seas",
-        "date": "2026-12-25",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3858
-      },
       {
         "shipName": "7am-4pm",
         "date": "2026-12-26",
@@ -228,6 +179,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-26T01:29:59.397Z"
+    "scrapedAt": "2026-12-26T14:41:53.504Z"
   }
 ]
