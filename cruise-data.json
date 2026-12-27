@@ -25,7 +25,7 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-27T02:18:42.119Z"
+    "scrapedAt": "2026-12-27T09:13:22.527Z"
   },
   {
     "recordType": "port",
@@ -95,26 +95,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-27T02:18:42.233Z"
+    "scrapedAt": "2026-12-27T09:13:22.610Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7am-4pm",
-        "date": "2026-12-26",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 5400
-      },
-      {
-        "shipName": "Oasis Of The Seas",
-        "date": "2026-12-26",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 5400
-      },
       {
         "shipName": "7am-4pm",
         "date": "2026-12-29",
@@ -186,6 +172,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-27T02:18:42.338Z"
+    "scrapedAt": "2026-12-27T09:13:22.695Z"
   }
 ]
