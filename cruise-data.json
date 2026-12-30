@@ -25,33 +25,12 @@
         "passengers": 1200
       }
     ],
-    "scrapedAt": "2026-12-30T03:38:34.240Z"
+    "scrapedAt": "2026-12-30T11:34:55.649Z"
   },
   {
     "recordType": "port",
     "name": "Ocho Rios",
     "upcomingArrivals": [
-      {
-        "shipName": "8am-4pm",
-        "date": "2026-12-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2030
-      },
-      {
-        "shipName": "AIDAdiva",
-        "date": "2026-12-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 2030
-      },
-      {
-        "shipName": "Eurodam",
-        "date": "2026-12-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 1850
-      },
       {
         "shipName": "7am-4pm",
         "date": "2026-12-30",
@@ -95,26 +74,12 @@
         "passengers": 2134
       }
     ],
-    "scrapedAt": "2026-12-30T03:38:34.346Z"
+    "scrapedAt": "2026-12-30T11:34:55.757Z"
   },
   {
     "recordType": "port",
     "name": "Falmouth",
     "upcomingArrivals": [
-      {
-        "shipName": "7am-4pm",
-        "date": "2026-12-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3634
-      },
-      {
-        "shipName": "Freedom Of The Seas",
-        "date": "2026-12-29",
-        "arrivalTime": "--:--",
-        "departureTime": "--:--",
-        "passengers": 3634
-      },
       {
         "shipName": "7:30am-4:45pm",
         "date": "2026-12-30",
@@ -172,6 +137,6 @@
         "passengers": 4132
       }
     ],
-    "scrapedAt": "2026-12-30T03:38:34.446Z"
+    "scrapedAt": "2026-12-30T11:34:55.860Z"
   }
 ]
